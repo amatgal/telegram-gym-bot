@@ -1,0 +1,4 @@
+token.txt
+data/*.png
+data/*.pdf
+__pycache__/
